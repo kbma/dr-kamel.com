@@ -164,6 +164,55 @@
   // --- Site en français uniquement : retire les liens vers les anciennes versions EN et AR ---
   $$('.lang-switch, link[rel="alternate"][hreflang]').forEach((el) => el.remove());
 
+  // --- Icônes Facebook : page officielle ---
+  $$('a[href="https://www.facebook.com/"]').forEach((a) => { a.href = 'https://www.facebook.com/ia.pratique.formation'; });
+
+  // --- Liste des articles : recherche et catégories dans le navigateur (site statique) ---
+  const list = $('#liste');
+  const search = $('.search-box input[name="q"]');
+  if (list && search) {
+    const norm = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[’‘]/g, "'").toLowerCase();
+    const cards = $$('.post-card', list).map((el) => ({ el, text: norm(el.textContent), cat: $('.card-tag', el).textContent.split('·')[0].trim() }));
+    const info = $('.results-info');
+    const tabs = $$('.category-tabs .tab-btn').map((el) => ({ el, cat: new URL(el.href).searchParams.get('cat') || '' }));
+    $('.pagination-wrapper')?.remove();
+    tabs.forEach((t) => {
+      const n = cards.filter((c) => !t.cat || c.cat === t.cat).length;
+      const small = $('small', t.el);
+      if (small) small.textContent = '(' + n + ')';
+      t.el.hidden = n === 0;
+      if (n === 0) t.el.style.display = 'none';
+    });
+    let cat = '';
+    const apply = () => {
+      const words = norm(search.value).split(/\s+/).filter(Boolean);
+      let n = 0;
+      cards.forEach((c) => {
+        const ok = (!cat || c.cat === cat) && words.every((w) => c.text.includes(w));
+        c.el.style.display = ok ? '' : 'none';
+        if (ok) { n += 1; c.el.classList.remove('pre'); }
+      });
+      tabs.forEach((t) => {
+        t.el.classList.toggle('active', t.cat === cat);
+        if (t.cat === cat) t.el.setAttribute('aria-current', 'page'); else t.el.removeAttribute('aria-current');
+      });
+      if (info) info.textContent = n === 0 ? 'Aucun article trouvé' : n + (n > 1 ? ' articles' : ' article');
+    };
+    const save = () => {
+      const p = new URLSearchParams();
+      if (cat) p.set('cat', cat);
+      if (search.value.trim()) p.set('q', search.value.trim());
+      history.replaceState(null, '', location.pathname + (p.toString() ? '?' + p : ''));
+    };
+    tabs.forEach((t) => t.el.addEventListener('click', (e) => { e.preventDefault(); cat = t.cat; apply(); save(); }));
+    search.addEventListener('input', () => { apply(); save(); });
+    search.form.addEventListener('submit', (e) => { e.preventDefault(); apply(); save(); });
+    const p0 = new URLSearchParams(location.search);
+    search.value = p0.get('q') || '';
+    cat = tabs.some((t) => t.cat === p0.get('cat')) ? p0.get('cat') : '';
+    apply();
+  }
+
   // --- Mesure d'audience : temps de lecture (onglet visible) + clics sur les articles externes ---
   const viewToken = document.body.dataset.v;
   if (viewToken && navigator.sendBeacon) {
