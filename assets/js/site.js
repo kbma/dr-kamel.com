@@ -121,31 +121,48 @@
     start();
   });
 
-  // --- Formulaire de contact (AJAX, repli en envoi classique) ---
+  // --- Formulaire de contact (site statique : ouvre WhatsApp ou l'email du visiteur, message prérempli) ---
+  const CONTACT_WHATSAPP = '21626388202';
+  const CONTACT_EMAIL = 'abbassi.kamel@gmail.com';
   $$('[data-contact-form]').forEach((form) => {
     const status = $('[data-contact-status]', form);
-    const success = form.parentElement.querySelector('[data-contact-success]');
     const btn = $('button[type="submit"]', form);
-    form.addEventListener('submit', async (e) => {
+    $('.captcha-row', form)?.remove();
+    btn.textContent = 'Envoyer par WhatsApp';
+    const mailBtn = btn.cloneNode(true);
+    mailBtn.textContent = 'Envoyer par email';
+    mailBtn.value = 'email';
+    mailBtn.style.marginTop = '10px';
+    btn.after(mailBtn);
+    form.addEventListener('submit', (e) => {
       e.preventDefault();
-      const label = btn.textContent;
-      btn.disabled = true;
-      btn.textContent = form.dataset.sending;
-      status.textContent = '';
-      status.classList.remove('error');
-      try {
-        const res = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
-        const data = await res.json();
-        if (data.success) { form.reset(); form.hidden = true; if (success) success.hidden = false; }
-        else { status.textContent = data.message; status.classList.add('error'); }
-      } catch (err) {
-        status.textContent = form.dataset.networkError;
-        status.classList.add('error');
+      const d = new FormData(form);
+      const v = (k) => String(d.get(k) || '').trim();
+      if (v('hp')) return;
+      const formation = v('formation') === '__autre' ? 'Autre / Sur mesure' : v('formation');
+      const body = [
+        ['Nom', v('name')],
+        ['Email', v('email')],
+        ['Téléphone', v('phone')],
+        ['Organisation', v('organisation')],
+        ['Formation', formation],
+        ['Participants', v('participants')],
+        ['Date souhaitée', v('date_souhaitee').split('-').reverse().join('/')],
+        ['Sujet', v('subject')],
+      ].filter((l) => l[1]).map((l) => l[0] + ' : ' + l[1]).join('\n') + '\n\n' + v('message');
+      if (e.submitter && e.submitter.value === 'email') {
+        const subject = v('subject') || formation || 'Demande depuis dr-kamel.com';
+        location.href = 'mailto:' + CONTACT_EMAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body.replace(/\n/g, '\r\n'));
+        status.textContent = 'Votre messagerie va s\'ouvrir : appuyez sur Envoyer pour transmettre le message. Si rien ne s\'ouvre, écrivez à ' + CONTACT_EMAIL + '.';
+      } else {
+        window.open('https://wa.me/' + CONTACT_WHATSAPP + '?text=' + encodeURIComponent(body), '_blank', 'noopener');
+        status.textContent = 'WhatsApp va s\'ouvrir : appuyez sur Envoyer pour transmettre le message. Si rien ne s\'ouvre, utilisez l\'envoi par email.';
       }
-      btn.disabled = false;
-      btn.textContent = label;
     });
   });
+
+  // --- Site en français uniquement : retire les liens vers les anciennes versions EN et AR ---
+  $$('.lang-switch, link[rel="alternate"][hreflang]').forEach((el) => el.remove());
 
   // --- Mesure d'audience : temps de lecture (onglet visible) + clics sur les articles externes ---
   const viewToken = document.body.dataset.v;
