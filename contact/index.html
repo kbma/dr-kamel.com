@@ -98,67 +98,10 @@
     </div>
 
     <div class="contact-box reveal">
-      <div class="form-success" hidden="" data-contact-success="">
-        <span class="success-icon"><svg class="ic" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span>
-        <h3>Merci, votre demande est bien reçue</h3>
-        <p>Je vous réponds sous 24 h avec une proposition ou une prochaine étape adaptée.</p>
-      </div>
-
-      <form method="post" action="/contact/" class="contact-form" data-contact-form="" data-sending="Envoi..." data-network-error="Erreur réseau — vérifiez la connexion au serveur">
-        <h3>Demande de devis ou de renseignements</h3>
-        <input type="hidden" name="csrf" value="ba771a1082bf824ef1381837fadb5666">
-
-        <div class="form-row">
-          <input name="name" placeholder="Votre nom *" required="" maxlength="190">
-          <input name="email" type="email" placeholder="Email *" required="" maxlength="190">
-        </div>
-        <div class="form-row">
-          <input name="phone" type="tel" inputmode="tel" autocomplete="tel" dir="ltr" placeholder="Téléphone (ex. +216 …)" maxlength="40" pattern="[0-9+()\s.\-]{6,40}" title="Chiffres, espaces et + uniquement">
-          <input name="organisation" placeholder="Établissement / organisation" maxlength="190">
-        </div>
-
-                <div class="form-row">
-          <select name="formation">
-            <option value="">Formation souhaitée</option>
-                          <option value="Formation Laravel en entreprise — développement web PHP moderne">Formation Laravel en entreprise — développement web PHP moderne</option>
-                          <option value="Formation PHP &amp; MySQL Fullstack — du front-end à la base de données">Formation PHP &amp; MySQL Fullstack — du front-end à la base de données</option>
-                          <option value="Formation WordPress — créer et gérer un site web professionnel">Formation WordPress — créer et gérer un site web professionnel</option>
-                          <option value="Formation Excel avancé — analyse de données, tableaux de bord et automatisation">Formation Excel avancé — analyse de données, tableaux de bord et automatisation</option>
-                          <option value="Formation IA et bureautique — PowerPoint, Word et Excel boostés par l’intelligence artificielle">Formation IA et bureautique — PowerPoint, Word et Excel boostés par l’intelligence artificielle</option>
-                          <option value="Formation développement web JavaScript — HTML, CSS, JavaScript, Node.js et React">Formation développement web JavaScript — HTML, CSS, JavaScript, Node.js et React</option>
-                          <option value="Formation Python — programmation, analyse de données et applications web">Formation Python — programmation, analyse de données et applications web</option>
-                          <option value="Formation HTML5 &amp; CSS3 — créer des sites web modernes et responsives">Formation HTML5 &amp; CSS3 — créer des sites web modernes et responsives</option>
-                          <option value="Formation React.js — développer des interfaces web dynamiques et modernes">Formation React.js — développer des interfaces web dynamiques et modernes</option>
-                          <option value="Formation Node.js &amp; Express — créer des APIs REST et des applications back-end">Formation Node.js &amp; Express — créer des APIs REST et des applications back-end</option>
-                          <option value="Formation Symfony — développement web PHP avancé avec un framework professionnel">Formation Symfony — développement web PHP avancé avec un framework professionnel</option>
-                          <option value="Formation MySQL &amp; SQL — bases de données relationnelles de la conception au requêtage avancé">Formation MySQL &amp; SQL — bases de données relationnelles de la conception au requêtage avancé</option>
-                          <option value="Formation sécurité informatique — protéger les applications et les données">Formation sécurité informatique — protéger les applications et les données</option>
-                          <option value="Formation DevOps — automatiser, déployer et superviser les applications web">Formation DevOps — automatiser, déployer et superviser les applications web</option>
-                          <option value="Formation Power BI — visualiser et analyser les données pour décider">Formation Power BI — visualiser et analyser les données pour décider</option>
-                          <option value="Formation bureautique complète — Word, Excel, PowerPoint et Outlook">Formation bureautique complète — Word, Excel, PowerPoint et Outlook</option>
-                          <option value="Formation outils collaboratifs — Google Workspace, Microsoft Teams et Planner">Formation outils collaboratifs — Google Workspace, Microsoft Teams et Planner</option>
-                          <option value="Formation marketing digital — stratégie web, réseaux sociaux et référencement">Formation marketing digital — stratégie web, réseaux sociaux et référencement</option>
-                          <option value="Formation Agile &amp; Scrum — piloter des projets IT de façon itérative">Formation Agile &amp; Scrum — piloter des projets IT de façon itérative</option>
-                          <option value="Formation IA &amp; développement — piloter le développement web par l'intelligence artificielle">Formation IA &amp; développement — piloter le développement web par l'intelligence artificielle</option>
-                          <option value="Formation création de site web — de l'idée à la mise en ligne (programme complet 80 h)">Formation création de site web — de l'idée à la mise en ligne (programme complet 80 h)</option>
-                        <option value="__autre">Autre / Sur mesure</option>
-          </select>
-          <input name="participants" type="number" min="1" max="999" placeholder="Nombre de participants" maxlength="4">
-        </div>
-        <div class="form-row">
-          <input name="date_souhaitee" type="date" placeholder="Date souhaitée">
-          <input name="subject" placeholder="Sujet (optionnel)" maxlength="255">
-        </div>
-        
-        <textarea name="message" placeholder="Décrivez votre besoin *" rows="4" required="" maxlength="10000"></textarea>
-        <input name="hp" type="text" autocomplete="off" tabindex="-1" class="hp" aria-hidden="true">
-        <div class="captcha-row">
-          <label class="captcha-label">Vérification : combien fait 9 + 5 ? *</label>
-          <input name="captcha" type="number" inputmode="numeric" min="1" max="99" required="" autocomplete="off" placeholder="Votre réponse" class="captcha-input">
-        </div>
-        <button class="btn btn-navy btn-block" type="submit">Envoyer ma demande</button>
-        <div class="status-msg" data-contact-status="" role="status"></div>
-      </form>
+      <h3>Comment me contacter ?</h3>
+      <p>Pour une réponse plus rapide, indiquez la formation souhaitée, le nombre de participants et la date prévue.</p>
+      <p><a class="btn btn-navy btn-block" href="https://wa.me/21626388202?text=Bonjour%20Dr%20Kamel%2C%20je%20souhaite%20des%20informations%20sur%20une%20formation." target="_blank" rel="noopener">Écrire sur WhatsApp</a></p>
+      <p><a class="btn btn-gold btn-block" href="mailto:abbassi.kamel@gmail.com?subject=Demande%20depuis%20dr-kamel.com">Envoyer un email</a></p>
     </div>
   </div>
 </section>
