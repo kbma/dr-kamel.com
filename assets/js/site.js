@@ -270,14 +270,45 @@
     ifr.allow = 'autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share';
     f.replaceWith(ifr);
   });
+  // Google Analytics : chargé seulement après « Accepter » (site statique, choix lu dans le navigateur)
+  const GA_ID = 'G-VV3ZJ7MC7P';
+  const savedChoice = () => (document.cookie.match(/(?:^|; )cookie_consent=(accepted|refused)/) || [])[1] || '';
+  let gaLoaded = false;
+  const startAnalytics = () => {
+    window['ga-disable-' + GA_ID] = false;
+    if (gaLoaded) return;
+    gaLoaded = true;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    window.gtag('config', GA_ID, { allow_google_signals: false, allow_ad_personalization_signals: false, cookie_expires: 60 * 60 * 24 * 390 });
+    const s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+    document.head.appendChild(s);
+  };
+  const stopAnalytics = () => {
+    window['ga-disable-' + GA_ID] = true;
+    document.cookie.split('; ').map((c) => c.split('=')[0]).filter((n) => /^_ga(_|$)/.test(n)).forEach((n) => {
+      ['', '; Domain=' + location.hostname, '; Domain=.' + location.hostname.replace(/^www\./, '')].forEach((d) => { document.cookie = n + '=; Max-Age=0; Path=/' + d; });
+    });
+  };
+  const showChoice = () => {
+    const el = $('[data-cookie-current]');
+    if (el) el.textContent = { accepted: 'Vous avez accepté la mesure d’audience.', refused: 'Vous avez refusé la mesure d’audience.' }[savedChoice()] || 'Aucun choix enregistré.';
+  };
+  const choice0 = savedChoice();
+  if (banner && choice0) banner.hidden = true;
+  if (choice0 === 'accepted') { startAnalytics(); loadEmbeds(); } else stopAnalytics();
+  showChoice();
   if (banner) {
     $$('[data-cookie-choice]', banner).forEach((b) => b.addEventListener('click', () => {
       const choice = b.dataset.cookieChoice;
       const secure = location.protocol === 'https:' ? '; Secure' : '';
       document.cookie = 'cookie_consent=' + choice + '; Max-Age=' + (60 * 60 * 24 * 182) + '; Path=/; SameSite=Lax' + secure;
       banner.hidden = true;
-      if (choice === 'accepted') loadEmbeds();
-      // le serveur active (ou efface) les cookies de mesure à la page suivante
+      if (choice === 'accepted') { startAnalytics(); loadEmbeds(); } else stopAnalytics();
+      showChoice();
     }));
   }
   $$('[data-cookie-manage]').forEach((b) => b.addEventListener('click', () => {
