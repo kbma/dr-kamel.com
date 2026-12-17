@@ -217,7 +217,7 @@
     <a class="read-more" href="/blog/excel-ia-20-problemes-resolus/">Lire la suite <svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"></path></svg></a>
   </div>
 </article>
-<script>document.querySelectorAll('[data-publier]').forEach(function(c){if(Date.now()>=Date.parse(c.dataset.publier)){c.hidden=false;c.style.display='';}else{c.remove();}});</script>
+<script>document.querySelectorAll('[data-publier]').forEach(function(c){if(/[?&]apercu=1/.test(location.search)||Date.now()>=Date.parse(c.dataset.publier)){c.hidden=false;c.style.display='';}else{c.remove();}});</script>
 <!--/guides-->
 <article class="service-card post-card reveal">
   <a class="card-media" href="/blog/systeme-claude-code-enseignant/"><img src="/images/guide-claude-code-enseignant.jpg" alt="Le système Claude Code de l'enseignant : guide gratuit" loading="lazy"><span class="date-badge">17 déc. 2026</span></a>
