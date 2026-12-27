@@ -287,3 +287,26 @@
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !lb.hidden) close(); });
   }
 })();
+
+// --- Google Analytics 4 (chargé sur toutes les pages, uniquement sur le site en ligne) ---
+(function () {
+  'use strict';
+  if (!/^(www\.)?dr-kamel\.com$/.test(location.hostname)) return;
+  const GA_ID = 'G-VV3ZJ7MC7P';
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () { window.dataLayer.push(arguments); };
+  // Publicité : jamais de cookies. Mesure d'audience : pas de cookies en Europe (EEE, Royaume-Uni, Suisse) sans consentement.
+  const ads = { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' };
+  window.gtag('consent', 'default', { ...ads, analytics_storage: 'granted' });
+  window.gtag('consent', 'default', {
+    ...ads,
+    analytics_storage: 'denied',
+    region: ['AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IE', 'IT', 'LV', 'LT', 'LU', 'MT', 'NL', 'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE', 'IS', 'LI', 'NO', 'GB', 'CH'],
+  });
+  window.gtag('js', new Date());
+  window.gtag('config', GA_ID);
+  const s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+  document.head.appendChild(s);
+})();
