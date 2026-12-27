@@ -562,6 +562,7 @@ a.page-btn:hover{border-color:var(--navy)}
 .cookie-actions{display:flex;gap:12px;flex:0 0 auto}
 .cookie-actions .btn{min-width:130px}
 .cookie-banner:not([hidden]) ~ .back-to-top,body:has(.cookie-banner:not([hidden])) .back-to-top{bottom:185px}
+body:has(.cookie-banner:not([hidden])) .whatsapp-fab{display:none}
 .footer-legal{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
 .footer-legal a:hover,.link-btn:hover{color:var(--gold)}
 .link-btn{background:none;border:0;padding:0;color:inherit;font:inherit;cursor:pointer;text-decoration:underline}

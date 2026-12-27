@@ -303,10 +303,66 @@
     analytics_storage: 'denied',
     region: ['AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IE', 'IT', 'LV', 'LT', 'LU', 'MT', 'NL', 'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE', 'IS', 'LI', 'NO', 'GB', 'CH'],
   });
+  // Choix du visiteur (bandeau), conservé 6 mois sur son appareil
+  const KEY = 'consentement-mesure';
+  const readChoice = () => {
+    try {
+      const c = JSON.parse(localStorage.getItem(KEY));
+      return c && Date.now() - c.date < 182 * 864e5 ? c.choix : null;
+    } catch (e) { return null; }
+  };
+  const apply = (choix) => {
+    window.gtag('consent', 'update', { analytics_storage: choix === 'oui' ? 'granted' : 'denied' });
+    if (choix === 'oui') return;
+    document.cookie.split(';').map((c) => c.split('=')[0].trim()).filter((n) => /^_ga/.test(n)).forEach((n) => {
+      document.cookie = n + '=; Max-Age=0; path=/; domain=.dr-kamel.com';
+      document.cookie = n + '=; Max-Age=0; path=/';
+    });
+  };
+  const saved = readChoice();
+  if (saved) apply(saved);
   window.gtag('js', new Date());
   window.gtag('config', GA_ID);
   const s = document.createElement('script');
   s.async = true;
   s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
   document.head.appendChild(s);
+
+  // --- Bandeau de consentement : affiché d'office aux visiteurs européens (d'après le fuseau horaire) ---
+  let banner = null;
+  const showBanner = () => {
+    if (!banner) {
+      banner = document.createElement('div');
+      banner.className = 'cookie-banner';
+      banner.setAttribute('role', 'region');
+      banner.setAttribute('aria-label', 'Cookies de mesure d’audience');
+      banner.innerHTML = '<div class="container cookie-inner"><div class="cookie-copy"><h2>Cookies de mesure d’audience</h2><p>'
+        + 'Avec votre accord, ce site utilise Google Analytics pour compter ses visites et savoir quelles pages sont lues. Aucun cookie publicitaire. '
+        + 'Vous pouvez changer d’avis à tout moment avec le lien « Cookies » en bas de page. '
+        + '<a href="https://policies.google.com/technologies/partner-sites?hl=fr" target="_blank" rel="noopener">Comment Google utilise ces données</a></p></div>'
+        + '<div class="cookie-actions"><button type="button" class="btn btn-sm btn-gold" data-choix="non">Refuser</button>'
+        + '<button type="button" class="btn btn-sm btn-gold" data-choix="oui">Accepter</button></div></div>';
+      banner.addEventListener('click', (e) => {
+        const b = e.target.closest('[data-choix]');
+        if (!b) return;
+        try { localStorage.setItem(KEY, JSON.stringify({ choix: b.dataset.choix, date: Date.now() })); } catch (err) { /* stockage indisponible */ }
+        apply(b.dataset.choix);
+        banner.hidden = true;
+      });
+      document.body.appendChild(banner);
+    }
+    banner.hidden = false;
+  };
+  const foot = document.querySelector('.footer-bottom-inner');
+  if (foot) {
+    const link = document.createElement('button');
+    link.type = 'button';
+    link.className = 'link-btn';
+    link.textContent = 'Cookies';
+    link.addEventListener('click', showBanner);
+    foot.appendChild(link);
+  }
+  const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
+  const europe = /^(Europe\/|Atlantic\/(Canary|Madeira|Azores|Reykjavik|Faroe)|Africa\/Ceuta|Arctic\/|Asia\/(Nicosia|Famagusta))/.test(tz);
+  if (europe && !saved) showBanner();
 })();
