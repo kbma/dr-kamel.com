@@ -328,6 +328,17 @@
   s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
   document.head.appendChild(s);
 
+  // --- Événements de contact (événements clés dans Google Analytics) ---
+  const track = (nom, params) => window.gtag('event', nom, { ...params, transport_type: 'beacon' });
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    if (/^https:\/\/wa\.me\/\+?\d/.test(a.href)) track('clic_whatsapp');
+    else if (a.protocol === 'tel:') track('clic_telephone');
+    else if (a.protocol === 'mailto:') track('clic_email');
+    else if (/(^|\.)udemy\.com$/.test(a.hostname)) track('clic_udemy', { lien: a.origin + a.pathname });
+  });
+
   // --- Bandeau de consentement : affiché d'office aux visiteurs européens (d'après le fuseau horaire) ---
   let banner = null;
   const showBanner = () => {
