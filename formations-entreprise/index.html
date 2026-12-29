@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Formations en entreprise : web, Microsoft 365, Excel et IA | Dr Kamel Abbassi</title>
+  <meta name="description" content="Formations intra-entreprise en présentiel ou à distance : Laravel, Symfony, PHP, JavaScript, MERN, Microsoft 365, Excel, Access, Power BI et IA générative. Ateliers pratiques et programme sur mesure.">
+  <link rel="canonical" href="https://dr-kamel.com/formations-entreprise/">
+  <link rel="alternate" hreflang="fr" href="https://dr-kamel.com/formations-entreprise/">
+  <link rel="alternate" hreflang="x-default" href="https://dr-kamel.com/formations-entreprise/">
+  <meta property="og:site_name" content="Dr Kamel Abbassi">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Formations en entreprise : web, Microsoft 365, Excel et IA | Dr Kamel Abbassi">
+  <meta property="og:description" content="Formations intra-entreprise en présentiel ou à distance : Laravel, Symfony, PHP, JavaScript, MERN, Microsoft 365, Excel, Access, Power BI et IA générative. Ateliers pratiques et programme sur mesure.">
+  <meta property="og:url" content="https://dr-kamel.com/formations-entreprise/">
+  <meta property="og:image" content="https://dr-kamel.com/images/session-web-istls.jpg">
+  <meta property="og:locale" content="fr_FR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Formations en entreprise : web, Microsoft 365, Excel et IA | Dr Kamel Abbassi">
+  <meta name="twitter:description" content="Formations intra-entreprise en présentiel ou à distance : Laravel, Symfony, PHP, JavaScript, MERN, Microsoft 365, Excel, Access, Power BI et IA générative. Ateliers pratiques et programme sur mesure.">
+  <meta name="twitter:image" content="https://dr-kamel.com/images/session-web-istls.jpg">
+  <meta name="author" content="Kamel Abbassi">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://dr-kamel.com/#kamel","name":"Kamel Abbassi","honorificPrefix":"Dr","jobTitle":"Formateur, consultant et expert en technologies Web","url":"https://dr-kamel.com/","image":"https://dr-kamel.com/images/1580159721520.jpg","email":"mailto:abbassi.kamel@gmail.com","telephone":"+21626388202","address":{"@type":"PostalAddress","addressLocality":"Tunis","addressCountry":"TN"},"knowsLanguage":["ar","fr","en"],"knowsAbout":["PHP","Laravel","Symfony","JavaScript","React","Node.js","WordPress","MySQL","Microsoft Excel","Intelligence artificielle","Formation professionnelle"],"alumniOf":[{"@type":"CollegeOrUniversity","name":"École Nationale d'Ingénieurs de Tunis (ENIT)"}],"sameAs":["https://www.youtube.com/@Kamelabbassi","https://www.udemy.com/user/kamel-abbassi/","https://www.facebook.com/ia.pratique.formation"]},{"@type":"WebSite","@id":"https://dr-kamel.com/#site","url":"https://dr-kamel.com/","name":"Dr Kamel Abbassi","inLanguage":"fr","publisher":{"@id":"https://dr-kamel.com/#kamel"}}]}</script>
+  <link rel="icon" href="/images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&amp;family=Open+Sans:wght@400;600;700&amp;display=swap">
+  <link rel="stylesheet" href="/assets/css/site.css?v=1796229757">
+
+  <style>
+    /* Page Formations en entreprise : styles propres à cette page */
+    .ent-domains{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px}
+    .ent-domain{background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);padding:30px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+    .ent-domain-head{display:flex;gap:16px;align-items:center;margin-bottom:18px}
+    .ent-domain-head h3{margin:0 0 4px;font-size:1.15rem}
+    .ent-domain-head .card-tag{margin:0}
+    .ent-domain-icon{width:52px;height:52px;flex:0 0 auto;display:grid;place-items:center;background:var(--navy);color:var(--gold);border-radius:var(--radius)}
+    .ent-list{list-style:none;margin:0 0 16px;padding:0}
+    .ent-list li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:11px 0;border-bottom:1px dashed var(--line)}
+    .ent-list li:last-child{border-bottom:0}
+    .ent-list a{font:600 14px/1.45 var(--font-head);color:var(--heading)}
+    .ent-list a:hover{color:var(--gold-2)}
+    .ent-list span{flex:0 0 auto;font:700 12px var(--font-head);color:var(--navy-3);background:var(--light);padding:4px 10px;border-radius:999px;white-space:nowrap}
+    .ent-public{margin:auto 0 0;font-size:14px;color:var(--muted)}
+    .ent-public strong{color:var(--heading)}
+    .ent-more{margin:40px 0 0}
+    .ent-facts{grid-template-columns:repeat(4,1fr);margin:40px 0 0}
+    .ent-subtitle{margin:44px 0 18px;font-size:1.15rem}
+    .ent-check{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 30px}
+    .ent-why{margin-top:10px;background:#fff}
+    .ent-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px;counter-reset:none}
+    .ent-steps li{position:relative;padding:28px 24px;border:1px solid var(--line);background:#fff}
+    .ent-step-n{display:inline-grid;place-items:center;width:42px;height:42px;margin-bottom:16px;background:var(--gold);color:var(--navy);border-radius:50%;font:800 17px var(--font-head)}
+    .ent-steps h3{font-size:1rem}
+    .ent-steps p{margin:0;font-size:14px;color:var(--muted);line-height:1.65}
+    .ent-faq{display:grid;gap:14px;max-width:860px}
+    .ent-faq details{border:1px solid var(--line);background:#fff;padding:0 24px}
+    .ent-faq summary{cursor:pointer;list-style:none;padding:18px 30px 18px 0;position:relative;font:700 15px/1.4 var(--font-head);color:var(--heading)}
+    .ent-faq summary::-webkit-details-marker{display:none}
+    .ent-faq summary::after{content:"+";position:absolute;inset-inline-end:0;top:14px;font-size:22px;color:var(--gold-2)}
+    .ent-faq details[open] summary::after{content:"\2212"}
+    .ent-faq details p{margin:0 0 20px}
+    #devis .course-cta{margin:0}
+    @media (max-width:1100px){.ent-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.ent-facts{grid-template-columns:repeat(2,1fr)}}
+    @media (max-width:820px){.ent-domains,.ent-check{grid-template-columns:1fr}}
+    @media (max-width:640px){.ent-steps,.ent-facts{grid-template-columns:1fr}.ent-domain{padding:22px}.ent-list li{flex-direction:column;gap:6px}}
+  </style>
+</head>
+<body class="page-formations page-formations-entreprise">
+  <div class="topbar">
+  <div class="container topbar-inner">
+    <div class="topbar-info">
+      <a href="tel:+21626388202" dir="ltr"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg>+216 26 388 202</a>
+      <a href="mailto:abbassi.kamel@gmail.com"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-10 6L2 7"></path></svg>abbassi.kamel@gmail.com</a>
+      <span class="hide-sm"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>Tunis, Tunisie</span>
+    </div>
+    <div class="topbar-right">
+      <div class="socials">
+                  <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.07C24 5.41 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.33l-.53 3.5h-2.8V24C19.62 23.1 24 18.1 24 12.07"></path></svg></a>                  <a href="https://www.youtube.com/@Kamelabbassi" target="_blank" rel="noopener" aria-label="Youtube"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"></path></svg></a>                                    <a href="https://wa.me/+21626388202" target="_blank" rel="noopener" aria-label="Whatsapp"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35zM12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88a9.82 9.82 0 0 1 6.99 2.9 9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.43 9.88-9.88 9.88zM20.46 3.49A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.31-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.49-8.41z"></path></svg></a>              </div>
+    </div>
+  </div>
+</div>
+
+<header class="site-header" data-header="">
+  <div class="container header-inner">
+    <a class="logo" href="/">
+      <span class="logo-mark">DK</span>
+      <span class="logo-text"><strong>Dr Kamel Abbassi</strong><small>Formateur · Consultant</small></span>
+    </a>
+    <nav class="main-nav" data-nav="" aria-label="Navigation principale">
+              <a href="/" class="">Accueil</a>
+              <a href="/#about" class="">À propos</a>
+              <a href="/#services" class="">Domaines</a>
+              <a href="/formations/" class="active">Formations</a>
+              <a href="/blog/" class="">Articles</a>
+              <a href="/contact/" class="">Contact</a>
+          </nav>
+    <a class="btn btn-gold header-cta" href="/#contact">Demander un devis</a>
+    <button class="burger" type="button" aria-label="Menu" aria-expanded="false" data-nav-toggle=""><span></span><span></span><span></span></button>
+  </div>
+</header>
+<section class="page-title" style="background-image:url('/images/session-web-istls.jpg')">
+  <div class="page-title-overlay"></div>
+  <div class="container page-title-inner">
+    <span class="kicker kicker-light">Entreprises, institutions et centres de formation</span>
+    <h1>Formations en entreprise</h1>
+    <p>Des formations pratiques pour faire progresser vos équipes en développement web, en bureautique et en IA générative, dans vos locaux ou à distance, avec un programme construit pour votre contexte.</p>
+    <nav class="breadcrumb" aria-label="Fil d'Ariane">
+      <a href="/">Accueil</a>
+      <span>/</span><a href="/formations/">Formations</a>
+      <span>/</span><span class="current">Formations en entreprise</span>
+    </nav>
+  </div>
+</section>
+
+<nav class="page-toc" aria-label="Sommaire">
+  <div class="container page-toc-inner">
+    <a href="#domaines">Domaines</a><a href="#formats">Formats</a><a href="#methode">Méthode</a><a href="#deroulement">Déroulement</a><a href="#references">Références</a><a href="#faq">Questions fréquentes</a>
+    <a class="page-toc-cta" href="#devis">Demander un devis <svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"></path></svg></a>
+  </div>
+</nav>
+
+<main>
+  <section class="features-strip">
+    <div class="container features-grid">
+      <div class="feature-box reveal">
+        <span class="feature-icon"><svg class="ic" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"></path><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"></path></svg></span>
+        <div><h3>Programme sur mesure</h3><p>Objectifs, durée et exercices construits à partir de votre activité et du niveau de vos équipes.</p></div>
+      </div>
+      <div class="feature-box reveal">
+        <span class="feature-icon"><svg class="ic" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z"></path></svg></span>
+        <div><h3>Ateliers pratiques</h3><p>Chaque notion est appliquée tout de suite, sur un projet fil rouge ou des cas proches de votre métier.</p></div>
+      </div>
+      <div class="feature-box reveal">
+        <span class="feature-icon"><svg class="ic" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="7"></circle><path d="M8.2 13.9 7 23l5-3 5 3-1.2-9.1"></path></svg></span>
+        <div><h3>20+ ans d'expérience</h3><p>Enseignant universitaire, formateur et développeur web : la technique et la pédagogie réunies.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="trust-band">
+    <div class="container">
+      <p class="trust-title">Ils m'ont confié la formation de leurs équipes</p>
+      <div class="trust-logos">
+        <div class="trust-item" title="Administration publique"><span>Ministère des Domaines de l'État</span></div>
+        <div class="trust-item" title="Enseignement &amp; Recherche"><span>Ministère de l'Enseignement Supérieur</span></div>
+        <div class="trust-item" title="Culture &amp; Communication"><span>Ministère des Affaires Culturelles</span></div>
+        <div class="trust-item" title="Administration publique"><span>Ministère de l'Environnement</span></div>
+        <div class="trust-item" title="Centre National des Technologies en Éducation"><span>CNTE</span></div>
+        <div class="trust-item" title="Société Nationale des Eaux"><span>SONEDE</span></div>
+        <div class="trust-item" title="Documentation Scientifique et Technique"><span>CNUDST</span></div>
+        <div class="trust-item" title="Centre de Calcul el-Khawarizmi"><span>CCK</span></div>
+        <div class="trust-item" title="Télécommunications"><span>Orange Tunisie</span></div>
+        <div class="trust-item" title="Formation internationale"><span>Eccentrix Canada</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="domaines" class="section section-light anchor-section">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Catalogue entreprise</span>
+        <h2 class="section-title">Ce que je peux former dans votre équipe</h2>
+        <p>Chaque programme se raccourcit, s'allonge ou se combine avec un autre. Les durées indiquées sont celles des programmes de base.</p>
+      </div>
+      <div class="ent-domains">
+        <article class="ent-domain reveal">
+          <div class="ent-domain-head">
+            <span class="ent-domain-icon"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"></path></svg></span>
+            <div><h3>Développement web PHP</h3><span class="card-tag">Laravel · Symfony · PHP avancé</span></div>
+          </div>
+          <ul class="ent-list">
+            <li><a href="/formations/formation-laravel/">Laravel : développement web PHP moderne</a><span>5 jours</span></li>
+            <li><a href="/formations/formation-symfony/">Symfony : framework PHP professionnel</a><span>4 à 5 jours</span></li>
+            <li><a href="/formations/formation-php-mysql-fullstack/">PHP &amp; MySQL Fullstack</a><span>7 jours</span></li>
+            <li><a href="/contact/">PHP avancé : objet, architecture, sécurité</a><span>Sur mesure</span></li>
+            <li><a href="/formations/formation-securite-web/">Sécurité des applications web</a><span>2 à 3 jours</span></li>
+          </ul>
+          <p class="ent-public"><strong>Pour :</strong> développeurs PHP, équipes informatiques</p>
+        </article>
+
+        <article class="ent-domain reveal">
+          <div class="ent-domain-head">
+            <span class="ent-domain-icon"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 10 5-10 5L2 7l10-5z"></path><path d="m2 17 10 5 10-5M2 12l10 5 10-5"></path></svg></span>
+            <div><h3>JavaScript, Node.js et MERN</h3><span class="card-tag">MongoDB · Express · React · Node.js</span></div>
+          </div>
+          <ul class="ent-list">
+            <li><a href="/formations/formation-javascript-fullstack/">Développement web JavaScript, du front au back</a><span>5 à 6 jours</span></li>
+            <li><a href="/formations/formation-reactjs/">React.js : interfaces web dynamiques</a><span>3 à 4 jours</span></li>
+            <li><a href="/formations/formation-nodejs/">Node.js &amp; Express : APIs REST</a><span>3 à 4 jours</span></li>
+            <li><a href="/contact/">Full Stack MERN sur un projet complet</a><span>Sur mesure</span></li>
+          </ul>
+          <p class="ent-public"><strong>Pour :</strong> développeurs, équipes informatiques, jeunes diplômés</p>
+        </article>
+
+        <article class="ent-domain reveal">
+          <div class="ent-domain-head">
+            <span class="ent-domain-icon"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M3 9h18M3 15h18M9 3v18"></path></svg></span>
+            <div><h3>Bureautique et Microsoft 365</h3><span class="card-tag">Microsoft 365 · Excel · Access · Power BI</span></div>
+          </div>
+          <ul class="ent-list">
+            <li><a href="/formations/formation-microsoft-365/">Microsoft 365 : travailler à plusieurs</a><span>3 jours</span></li>
+            <li><a href="/formations/formation-excel-avance/">Excel avancé : analyses, tableaux de bord, macros</a><span>2 à 4 jours</span></li>
+            <li><a href="/contact/">Access : bases de données et applications de gestion</a><span>Sur mesure</span></li>
+            <li><a href="/formations/formation-power-bi/">Power BI : tableaux de bord pour décider</a><span>3 jours</span></li>
+            <li><a href="/formations/formation-bureautique/">Bureautique complète : Word, Excel, PowerPoint, Outlook</a><span>2 à 5 jours</span></li>
+          </ul>
+          <p class="ent-public"><strong>Pour :</strong> cadres, équipes administratives, assistants, enseignants</p>
+        </article>
+
+        <article class="ent-domain reveal">
+          <div class="ent-domain-head">
+            <span class="ent-domain-icon"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"></path><path d="M19 17l.8 2.2L22 20l-2.2.8L19 23l-.8-2.2L16 20l2.2-.8z"></path></svg></span>
+            <div><h3>IA générative au travail</h3><span class="card-tag">Bureautique · Développement</span></div>
+          </div>
+          <ul class="ent-list">
+            <li><a href="/formations/formation-ia-bureautique/">IA et bureautique : Word, Excel et PowerPoint</a><span>2 jours</span></li>
+            <li><a href="/formations/formation-ia-developpement/">IA et développement web</a><span>5 jours</span></li>
+          </ul>
+          <p class="ent-public"><strong>Pour :</strong> tous les métiers, équipes de développement</p>
+        </article>
+      </div>
+      <p class="center-block ent-more"><a class="btn btn-outline" href="/formations/#sur-mesure">Voir les 20 programmes <svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"></path></svg></a></p>
+    </div>
+  </section>
+
+  <section id="formats" class="section anchor-section">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Formats</span>
+        <h2 class="section-title">Un format qui s'adapte à votre organisation</h2>
+      </div>
+      <div class="cards-grid cols-3">
+        <article class="service-card reveal"><div class="card-body">
+          <span class="card-tag">Présentiel</span>
+          <h3>Intra-entreprise, dans vos locaux</h3>
+          <p>Je viens former un groupe de votre organisation. Les exercices se font sur les postes des participants, préparés avec eux en début de formation.</p>
+        </div></article>
+        <article class="service-card reveal"><div class="card-body">
+          <span class="card-tag">À distance</span>
+          <h3>Classe virtuelle</h3>
+          <p>Sur l'outil de visioconférence que vous utilisez déjà, avec les mêmes ateliers, des temps de pratique encadrés et des corrections en direct.</p>
+        </div></article>
+        <article class="service-card reveal"><div class="card-body">
+          <span class="card-tag">Parcours</span>
+          <h3>Parcours long</h3>
+          <p>Des journées réparties sur plusieurs semaines, ou un parcours complet comme la création de site web en 80 h, pour mener une équipe débutante jusqu'à un projet en ligne.</p>
+        </div></article>
+      </div>
+
+      <div class="course-facts course-facts-4 ent-facts">
+        <div><small>Durée</small><strong>1 à 12 jours selon le thème</strong></div>
+        <div><small>Niveau</small><strong>Débutant à avancé</strong></div>
+        <div><small>Langues</small><strong>Français, arabe, anglais</strong></div>
+        <div><small>Tarif</small><strong>Sur devis</strong></div>
+      </div>
+
+      <h3 class="ent-subtitle">Pour qui ?</h3>
+      <ul class="check-list ent-check">
+        <li><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span><strong>Équipes informatiques et développeurs</strong> : frameworks, APIs, sécurité et bonnes pratiques.</span></li>
+        <li><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span><strong>Cadres et équipes administratives</strong> : Excel, Microsoft 365, Access, présentations et IA au quotidien.</span></li>
+        <li><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span><strong>Enseignants et formateurs</strong> : outils numériques et IA pour préparer et animer leurs cours.</span></li>
+        <li><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span><strong>Jeunes diplômés</strong> : des réflexes de développeur directement utiles en entreprise.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="methode" class="section section-light anchor-section">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Méthode</span>
+        <h2 class="section-title">On apprend en faisant</h2>
+        <p>Peu de théorie à la fois, beaucoup de pratique : les participants repartent avec ce qu'ils ont construit.</p>
+      </div>
+    </div>
+    <div class="container why-grid ent-why">
+      <div class="why-item reveal">
+        <span class="why-icon"><svg class="ic" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg></span>
+        <h3>Un projet fil rouge</h3>
+        <p>Une application, un tableau de bord ou un site construit du début à la fin de la formation.</p>
+      </div>
+      <div class="why-item reveal">
+        <span class="why-icon"><svg class="ic" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z"></path></svg></span>
+        <h3>La pratique d'abord</h3>
+        <p>Une courte démonstration, un exercice guidé, puis un exercice en autonomie. Chaque notion sert tout de suite.</p>
+      </div>
+      <div class="why-item reveal">
+        <span class="why-icon"><svg class="ic" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg></span>
+        <h3>Des retours individuels</h3>
+        <p>Je passe auprès de chaque participant, je corrige vite et j'adapte le rythme au groupe.</p>
+      </div>
+      <div class="why-item reveal">
+        <span class="why-icon"><svg class="ic" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg></span>
+        <h3>Des cas de votre métier</h3>
+        <p>Les exemples et les données d'exercice sont choisis près de votre activité, pour rester utiles après la session.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="deroulement" class="section anchor-section">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Déroulement</span>
+        <h2 class="section-title">De votre demande à la session</h2>
+      </div>
+      <ol class="ent-steps">
+        <li class="reveal"><span class="ent-step-n">1</span><h3>On échange sur votre besoin</h3><p>Un appel de 30 minutes pour cerner le public, le niveau, les objectifs et votre calendrier.</p></li>
+        <li class="reveal"><span class="ent-step-n">2</span><h3>Je vous envoie une proposition</h3><p>Programme détaillé, durée, format et devis, ajustés à ce que vous m'avez décrit.</p></li>
+        <li class="reveal"><span class="ent-step-n">3</span><h3>La formation</h3><p>Ateliers pratiques en présentiel ou à distance, au rythme du groupe.</p></li>
+        <li class="reveal"><span class="ent-step-n">4</span><h3>Après la session</h3><p>Les participants peuvent revoir les notions avec mes vidéos YouTube et mes cours en ligne.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="references" class="section section-light anchor-section">
+    <div class="container">
+      <div class="section-head split">
+        <div>
+          <span class="kicker">Références</span>
+          <h2 class="section-title">Formations déjà réalisées</h2>
+        </div>
+        <a class="btn btn-outline" href="/formations/#sessions">Photos et témoignages <svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"></path></svg></a>
+      </div>
+      <div class="training-table" role="table">
+        <div class="training-row training-head" role="row">
+          <span role="columnheader">Thème</span>
+          <span role="columnheader">Organisme bénéficiaire</span>
+          <span role="columnheader">Durée</span>
+          <span role="columnheader">Date</span>
+        </div>
+        <div class="training-row reveal" role="row"><strong role="cell">Fullstack PHP</strong><span role="cell">Centre National des Technologies en Éducation (CNTE)</span><span role="cell">7 jours</span><span role="cell" class="training-date">Nov. – déc. 2023</span></div>
+        <div class="training-row reveal" role="row"><strong role="cell">Excel avancé</strong><span role="cell">Ministère des Domaines de l’État et des Affaires foncières</span><span role="cell">4 jours</span><span role="cell" class="training-date">Nov. 2023</span></div>
+        <div class="training-row reveal" role="row"><strong role="cell">WordPress</strong><span role="cell">CNUDST – Centre National Universitaire de Documentation Scientifique et Technique</span><span role="cell">4 jours</span><span role="cell" class="training-date">Déc. 2022</span></div>
+        <div class="training-row reveal" role="row"><strong role="cell">HTML, CSS et JavaScript</strong><span role="cell">SONEDE</span><span role="cell">6 jours</span><span role="cell" class="training-date">Déc. 2021</span></div>
+        <div class="training-row reveal" role="row"><strong role="cell">WordPress + Bootstrap</strong><span role="cell">Ministère de l’Enseignement Supérieur et de la Recherche Scientifique</span><span role="cell">5 jours</span><span role="cell" class="training-date">Mars 2021</span></div>
+        <div class="training-row reveal" role="row"><strong role="cell">Laravel 5.x</strong><span role="cell">CCK – Centre de Calcul el-Khawarizmi</span><span role="cell">5 jours</span><span role="cell" class="training-date">Juil. 2019</span></div>
+        <div class="training-row reveal" role="row"><strong role="cell">Joomla</strong><span role="cell">Orange Tunisie</span><span role="cell">–</span><span role="cell" class="training-date">Mars 2019</span></div>
+      </div>
+
+      <h3 class="ent-subtitle">Autres interventions</h3>
+      <ul class="check-list ent-check">
+        <li><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span><strong>Excel avancé en anglais</strong> pour des cadres de la fonction publique du Canada, avec Eccentrix Canada (1 journée, en ligne).</span></li>
+        <li><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span><strong>Présentations interactives avec PowerPoint</strong> pour les cadres supérieurs du Ministère de l’Environnement, avec le Cabinet Future Skills (2 jours).</span></li>
+        <li><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span><strong>WordPress et Laravel</strong> pour le Ministère des Affaires Culturelles (ateliers intensifs).</span></li>
+        <li><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span><strong>Word, Excel et PowerPoint</strong> à l’ICCF (plusieurs sessions de certification).</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq" class="section anchor-section">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Questions fréquentes</span>
+        <h2 class="section-title">Avant de demander un devis</h2>
+      </div>
+      <div class="ent-faq">
+        <details class="reveal" open>
+          <summary>Combien coûte une formation ?</summary>
+          <p>Le tarif dépend de la durée, du nombre de participants, du format et du lieu. Je vous envoie un devis après notre premier échange.</p>
+        </details>
+        <details class="reveal">
+          <summary>Peut-on adapter un programme existant ?</summary>
+          <p>Oui. Les programmes en ligne sont des points de départ : on retire, on ajoute ou on combine des modules selon le niveau de l'équipe et vos objectifs.</p>
+        </details>
+        <details class="reveal">
+          <summary>Dans quelle langue se déroule la formation ?</summary>
+          <p>En français, en arabe ou en anglais. J'ai par exemple animé une formation Excel avancé entièrement en anglais pour des cadres du secteur public canadien.</p>
+        </details>
+        <details class="reveal">
+          <summary>Que faut-il prévoir côté matériel ?</summary>
+          <p>En présentiel, une salle avec un ordinateur par participant et un vidéoprojecteur. La proposition liste les logiciels à installer, et on prépare les postes ensemble en début de formation si besoin.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="devis" class="section section-light anchor-section">
+    <div class="container">
+      <div class="course-cta">
+        <div>
+          <h3>Parlons de votre projet de formation</h3>
+          <p>Dites-moi le thème, le public et la période qui vous convient : je reviens vers vous avec une proposition.</p>
+        </div>
+        <div class="course-cta-actions">
+          <a class="btn btn-gold" href="/contact/">Demander un devis</a>
+          <a class="btn btn-navy" href="https://calendly.com/abbassi-kamel/30min" target="_blank" rel="noopener">Prendre rendez-vous</a>
+          <a class="btn btn-whatsapp" href="https://wa.me/+21626388202" target="_blank" rel="noopener"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35zM12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88a9.82 9.82 0 0 1 6.99 2.9 9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.43 9.88-9.88 9.88zM20.46 3.49A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.31-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.49-8.41z"></path></svg> WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+
+<div class="lightbox" hidden="" data-lightbox-box="">
+  <div class="lightbox-inner">
+    <button type="button" class="lightbox-close" data-lightbox-close="" aria-label="Fermer">×</button>
+    <img src="" alt="">
+    <div class="lightbox-copy"><h3></h3><p></p></div>
+  </div>
+</div>
+  <footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-col footer-about">
+      <a class="logo logo-light" href="/">
+        <span class="logo-mark">DK</span>
+        <span class="logo-text"><strong>Dr Kamel Abbassi</strong><small>Formateur · Consultant</small></span>
+      </a>
+      <p>Formations sur mesure, accompagnement technique et conseil pour institutions, entreprises et centres de formation.</p>
+      <div class="socials socials-lg">
+                  <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.07C24 5.41 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.33l-.53 3.5h-2.8V24C19.62 23.1 24 18.1 24 12.07"></path></svg></a>                  <a href="https://www.youtube.com/@Kamelabbassi" target="_blank" rel="noopener" aria-label="Youtube"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"></path></svg></a>                                    <a href="https://wa.me/+21626388202" target="_blank" rel="noopener" aria-label="Whatsapp"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35zM12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88a9.82 9.82 0 0 1 6.99 2.9 9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.43 9.88-9.88 9.88zM20.46 3.49A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.31-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.49-8.41z"></path></svg></a>              </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Articles récents</h4>
+      <ul class="footer-posts">
+                  <li><a href="/blog/erp-de-scolarite-qui-pilote-le-deploiement-quand-chacun-pilote-son-perimetre/">ERP de scolarité : qui pilote le déploiement quand chacun pilote son périmètre ?</a><small><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"></rect><path d="M16 2v4M8 2v4M3 10h18"></path></svg> 3 déc. 2026</small></li>
+                  <li><a href="/blog/un-chercheur-en-securite-rapporte-avoir-detecte-une-exploitation-reussie-de-la-faille-php2shell-alors-que-des-millions-d-hotes-php-tardent-a-appliquer/">Un chercheur en sécurité rapporte avoir détecté une exploitation réussie de la faille PHP2Shell, alors que des millions d'hôtes PHP tardent à appliquer les correctifs et restent exposés en ligne</a><small><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"></rect><path d="M16 2v4M8 2v4M3 10h18"></path></svg> 1 déc. 2026</small></li>
+                  <li><a href="/blog/la-poste-s-entend-avec-4-syndicats-sur-l-ia-au-travail/">La Poste s’entend avec 4 syndicats sur l’IA au travail</a><small><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"></rect><path d="M16 2v4M8 2v4M3 10h18"></path></svg> 30 nov. 2026</small></li>
+              </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Liens utiles</h4>
+      <ul class="footer-links">
+        <li><a href="/#services">Domaines</a></li>
+        <li><a href="/formations/">Formations</a></li>
+        <li><a href="/blog/">Articles</a></li>
+        <li><a href="https://www.udemy.com/user/kamel-abbassi/" target="_blank" rel="noopener">Udemy</a></li>      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul class="footer-contact">
+        <li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"></path><circle cx="12" cy="10" r="3"></circle></svg><span>Tunis, Tunisie</span></li>
+        <li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg><a href="tel:+21626388202" dir="ltr">+216 26 388 202</a></li>
+        <li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-10 6L2 7"></path></svg><a href="mailto:abbassi.kamel@gmail.com">abbassi.kamel@gmail.com</a></li>
+        <li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"></rect><path d="M16 2v4M8 2v4M3 10h18"></path></svg><a href="https://calendly.com/abbassi-kamel/30min" target="_blank" rel="noopener">Prendre rendez-vous</a></li>      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container footer-bottom-inner">
+      <span>© 2026 Dr Kamel Abbassi. Tous droits réservés.</span>
+    </div>
+  </div>
+  <button type="button" class="back-to-top" aria-label="Haut de page" data-back-to-top="">↑</button>
+</footer>
+  <a class="whatsapp-fab" href="https://wa.me/+21626388202" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="ic" width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35zM12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88a9.82 9.82 0 0 1 6.99 2.9 9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.43 9.88-9.88 9.88zM20.46 3.49A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.31-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.49-8.41z"></path></svg></a>
+  <script src="/assets/js/site.js?v=1796200002" defer=""></script>
+
+
+</body></html>
