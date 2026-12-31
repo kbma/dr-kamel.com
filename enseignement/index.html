@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Enseignement : modules universitaires en informatique | Dr Kamel Abbassi</title>
+  <meta name="description" content="Modules enseignés à l'université par Dr Kamel Abbassi, maître-assistant à l'ISCAE : C2I et Excel, ERP sous Access, développement web PHP/MySQL, JavaScript Full Stack et MERN.">
+  <link rel="canonical" href="https://dr-kamel.com/enseignement/">
+  <link rel="alternate" hreflang="fr" href="https://dr-kamel.com/enseignement/">
+  <link rel="alternate" hreflang="x-default" href="https://dr-kamel.com/enseignement/">
+  <meta property="og:site_name" content="Dr Kamel Abbassi">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Enseignement : modules universitaires en informatique | Dr Kamel Abbassi">
+  <meta property="og:description" content="Modules enseignés à l'université par Dr Kamel Abbassi, maître-assistant à l'ISCAE : C2I et Excel, ERP sous Access, développement web PHP/MySQL, JavaScript Full Stack et MERN.">
+  <meta property="og:url" content="https://dr-kamel.com/enseignement/">
+  <meta property="og:image" content="https://dr-kamel.com/images/Laravel-MAC.jpg">
+  <meta property="og:locale" content="fr_FR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Enseignement : modules universitaires en informatique | Dr Kamel Abbassi">
+  <meta name="twitter:description" content="Modules enseignés à l'université par Dr Kamel Abbassi, maître-assistant à l'ISCAE : C2I et Excel, ERP sous Access, développement web PHP/MySQL, JavaScript Full Stack et MERN.">
+  <meta name="twitter:image" content="https://dr-kamel.com/images/Laravel-MAC.jpg">
+  <meta name="author" content="Kamel Abbassi">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://dr-kamel.com/#kamel","name":"Kamel Abbassi","honorificPrefix":"Dr","jobTitle":"Formateur, consultant et expert en technologies Web","url":"https://dr-kamel.com/","image":"https://dr-kamel.com/images/1580159721520.jpg","email":"mailto:abbassi.kamel@gmail.com","telephone":"+21626388202","address":{"@type":"PostalAddress","addressLocality":"Tunis","addressCountry":"TN"},"knowsLanguage":["ar","fr","en"],"knowsAbout":["PHP","Laravel","Symfony","JavaScript","React","Node.js","WordPress","MySQL","Microsoft Excel","Intelligence artificielle","Formation professionnelle"],"alumniOf":[{"@type":"CollegeOrUniversity","name":"École Nationale d'Ingénieurs de Tunis (ENIT)"}],"sameAs":["https://www.youtube.com/@Kamelabbassi","https://www.udemy.com/user/kamel-abbassi/","https://www.facebook.com/ia.pratique.formation"]},{"@type":"CollectionPage","@id":"https://dr-kamel.com/enseignement/","url":"https://dr-kamel.com/enseignement/","name":"Enseignement : modules universitaires en informatique | Dr Kamel Abbassi","description":"Modules enseignés à l'université par Dr Kamel Abbassi, maître-assistant à l'ISCAE : C2I et Excel, ERP sous Access, développement web PHP/MySQL, JavaScript Full Stack et MERN.","inLanguage":"fr","about":{"@id":"https://dr-kamel.com/#kamel"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://dr-kamel.com/"},{"@type":"ListItem","position":2,"name":"Enseignement","item":"https://dr-kamel.com/enseignement/"}]}]}</script>
+  <link rel="icon" href="/images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&amp;family=Open+Sans:wght@400;600;700&amp;display=swap">
+  <link rel="stylesheet" href="/assets/css/site.css?v=1798740000">
+
+  <style>
+    /* Page Enseignement : styles propres à cette page */
+    .ens-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px}
+    .ens-card{background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);padding:30px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+    .ens-head{display:flex;gap:16px;align-items:flex-start;margin-bottom:18px}
+    .ens-head h3{margin:0 0 8px;font-size:1.15rem}
+    .ens-icon{width:52px;height:52px;flex:0 0 auto;display:grid;place-items:center;background:var(--navy);color:var(--gold);border-radius:var(--radius)}
+    .ens-tags{display:flex;flex-wrap:wrap;gap:8px}
+    .ens-tags span{font:700 12px/1.4 var(--font-head);color:var(--navy-3);background:var(--light);padding:4px 10px;border-radius:12px}
+    .ens-card h4{margin:0 0 12px;font-size:.95rem}
+    .ens-links{margin-top:auto;padding-top:20px;border-top:1px solid var(--line);display:grid;gap:18px}
+    .ens-card .check-list{margin-bottom:24px}
+    .ens-res ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+    .ens-res a{display:flex;gap:10px;align-items:flex-start;font:600 14px/1.45 var(--font-head);color:var(--heading)}
+    .ens-res a:hover{color:var(--gold-2)}
+    .ens-res .ic{margin-top:2px;color:var(--gold-2)}
+    @media (max-width:820px){.ens-grid{grid-template-columns:1fr}}
+    @media (max-width:640px){.ens-card{padding:22px}}
+  </style>
+</head>
+<body class="page-enseignement">
+  <div class="topbar">
+  <div class="container topbar-inner">
+    <div class="topbar-info">
+      <a href="tel:+21626388202" dir="ltr"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg>+216 26 388 202</a>
+      <a href="mailto:abbassi.kamel@gmail.com"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-10 6L2 7"></path></svg>abbassi.kamel@gmail.com</a>
+      <span class="hide-sm"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>Tunis, Tunisie</span>
+    </div>
+    <div class="topbar-right">
+      <div class="socials">
+                  <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.07C24 5.41 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.33l-.53 3.5h-2.8V24C19.62 23.1 24 18.1 24 12.07"></path></svg></a>                  <a href="https://www.youtube.com/@Kamelabbassi" target="_blank" rel="noopener" aria-label="Youtube"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"></path></svg></a>                                    <a href="https://wa.me/+21626388202" target="_blank" rel="noopener" aria-label="Whatsapp"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35zM12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88a9.82 9.82 0 0 1 6.99 2.9 9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.43 9.88-9.88 9.88zM20.46 3.49A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.31-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.49-8.41z"></path></svg></a>              </div>
+    </div>
+  </div>
+</div>
+
+<header class="site-header" data-header="">
+  <div class="container header-inner">
+    <a class="logo" href="/">
+      <span class="logo-mark">DK</span>
+      <span class="logo-text"><strong>Dr Kamel Abbassi</strong><small>Formateur · Consultant</small></span>
+    </a>
+    <nav class="main-nav" data-nav="" aria-label="Navigation principale">
+              <a href="/" class="">Accueil</a>
+              <a href="/#about" class="">À propos</a>
+              <a href="/#services" class="">Domaines</a>
+              <a href="/formations/" class="">Formations</a>
+              <a href="/enseignement/" class="active">Enseignement</a>
+              <a href="/blog/" class="">Articles</a>
+              <a href="/contact/" class="">Contact</a>
+          </nav>
+    <a class="btn btn-gold header-cta" href="/#contact">Demander un devis</a>
+    <button class="burger" type="button" aria-label="Menu" aria-expanded="false" data-nav-toggle=""><span></span><span></span><span></span></button>
+  </div>
+</header>
+<section class="page-title" style="background-image:url('/images/Laravel-MAC.jpg')">
+  <div class="page-title-overlay"></div>
+  <div class="container page-title-inner">
+    <span class="kicker kicker-light">Enseignement supérieur</span>
+    <h1>Enseignement</h1>
+    <p>Les modules que j'enseigne à l'université, avec leurs objectifs, des vidéos et des supports pour les étudiants.</p>
+    <nav class="breadcrumb" aria-label="Fil d'Ariane">
+      <a href="/">Accueil</a>
+      <span>/</span><span class="current">Enseignement</span>
+    </nav>
+  </div>
+</section>
+
+<nav class="page-toc" aria-label="Sommaire">
+  <div class="container page-toc-inner"><a href="#c2i-excel">C2I / Excel</a><a href="#erp-rso">ERP adapté RSO</a><a href="#developpement-web">Développement web</a><a href="#javascript-mern">JavaScript / MERN</a></div>
+</nav>
+
+<main>
+  <section class="section section-light">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Modules</span>
+        <h2 class="section-title">Modules enseignés</h2>
+      </div>
+      <div class="ens-grid">
+        <article id="c2i-excel" class="ens-card anchor-section">
+          <div class="ens-head"><span class="ens-icon"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M3 9h18M3 15h18M9 3v18"></path></svg></span><div><h3>C2I / ATIC1 : Excel</h3><div class="ens-tags"><span>ISCAE, Université de la Manouba</span><span>2026-2027</span></div></div></div>
+          <p>Prendre en main Excel par une série de travaux pratiques, des premiers calculs aux fonctions conditionnelles.</p>
+          <h4>Objectifs</h4>
+          <ul class="check-list"><li><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Construire et mettre en forme un tableau de calcul</span></li><li><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Écrire des formules et utiliser les fonctions prédéfinies</span></li><li><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Combiner les fonctions logiques et conditionnelles : SI, ET, OU, NB.SI</span></li></ul>
+          <div class="ens-links"><div class="ens-res"><h4>Vidéos</h4><ul><li><a href="https://www.youtube.com/playlist?list=PL3eyDP819Nzr4Zaw5zghafpVUCxmdOfMi" target="_blank" rel="noopener"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 3 14 9-14 9z"></path></svg><span>Créer une facture professionnelle avec Excel, étape par étape</span></a></li></ul></div><div class="ens-res"><h4>Supports à télécharger</h4><ul><li><a href="/documents/excel-ia-exercices.xlsx" target="_blank" rel="noopener"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"></path></svg><span>Classeur d'exercices Excel (.xlsx)</span></a></li><li><a href="/documents/guide-excel-ia-20-problemes-resolus.pdf" target="_blank" rel="noopener"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"></path></svg><span>Guide : 20 problèmes Excel résolus (PDF)</span></a></li></ul></div></div>
+        </article>
+        <article id="erp-rso" class="ens-card anchor-section">
+          <div class="ens-head"><span class="ens-icon"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"></ellipse><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"></path></svg></span><div><h3>TIC : application d'un ERP adapté RSO</h3><div class="ens-tags"><span>Master professionnel Management de la performance &amp; RSO</span><span>2026-2027</span></div></div></div>
+          <p>Comprendre les bases de données relationnelles, puis créer sous Microsoft Access une petite application de gestion adaptée à la RSO.</p>
+          <h4>Objectifs</h4>
+          <ul class="check-list"><li><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Modéliser des données et relier des tables</span></li><li><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Interroger les données avec des requêtes</span></li><li><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Créer des formulaires, des états et une navigation entre fenêtres</span></li></ul>
+          
+        </article>
+        <article id="developpement-web" class="ens-card anchor-section">
+          <div class="ens-head"><span class="ens-icon"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"></path></svg></span><div><h3>Développement web : HTML, CSS, JavaScript, PHP et MySQL</h3></div></div>
+          <p>Construire un site web dynamique, de la page HTML jusqu'à l'application reliée à une base de données.</p>
+          <h4>Objectifs</h4>
+          <ul class="check-list"><li><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Structurer et mettre en forme des pages avec HTML et CSS</span></li><li><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Rendre une page interactive avec JavaScript</span></li><li><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Traiter des formulaires et gérer des sessions en PHP</span></li><li><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Créer une base MySQL et réaliser un CRUD</span></li></ul>
+          <div class="ens-links"><div class="ens-res"><h4>Vidéos</h4><ul><li><a href="https://www.youtube.com/playlist?list=PL3eyDP819Nzq9mBxnRp43gWc4OpDuwIqm" target="_blank" rel="noopener"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 3 14 9-14 9z"></path></svg><span>CRUD PHP avec IA : projet complet</span></a></li><li><a href="https://www.youtube.com/playlist?list=PL3eyDP819Nzq1pfi7Limioypf90PTX5Cv" target="_blank" rel="noopener"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 3 14 9-14 9z"></path></svg><span>Les bases de SQL</span></a></li></ul></div><div class="ens-res"><h4>Supports à télécharger</h4><ul><li><a href="/documents/guide-securite-php-25-failles-ia.pdf" target="_blank" rel="noopener"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"></path></svg><span>Guide : 25 failles de sécurité PHP (PDF)</span></a></li></ul></div></div>
+        </article>
+        <article id="javascript-mern" class="ens-card anchor-section">
+          <div class="ens-head"><span class="ens-icon"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 10 5-10 5L2 7l10-5z"></path><path d="m2 17 10 5 10-5M2 12l10 5 10-5"></path></svg></span><div><h3>JavaScript Full Stack / MERN</h3></div></div>
+          <p>Développer une application complète en JavaScript avec MongoDB, Express, React et Node.js.</p>
+          <h4>Objectifs</h4>
+          <ul class="check-list"><li><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Comprendre l'asynchrone, AJAX et les API</span></li><li><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Créer une API avec Node.js, Express et MongoDB</span></li><li><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Développer une interface React qui consomme cette API</span></li></ul>
+          <div class="ens-links"><div class="ens-res"><h4>Supports à télécharger</h4><ul><li><a href="/documents/guide-application-mern-7-etapes-ia.pdf" target="_blank" rel="noopener"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"></path></svg><span>Guide : une application MERN en 7 étapes (PDF)</span></a></li></ul></div></div>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-col footer-about">
+      <a class="logo logo-light" href="/">
+        <span class="logo-mark">DK</span>
+        <span class="logo-text"><strong>Dr Kamel Abbassi</strong><small>Formateur · Consultant</small></span>
+      </a>
+      <p>Formations sur mesure, accompagnement technique et conseil pour institutions, entreprises et centres de formation.</p>
+      <div class="socials socials-lg">
+                  <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.07C24 5.41 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.33l-.53 3.5h-2.8V24C19.62 23.1 24 18.1 24 12.07"></path></svg></a>                  <a href="https://www.youtube.com/@Kamelabbassi" target="_blank" rel="noopener" aria-label="Youtube"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"></path></svg></a>                                    <a href="https://wa.me/+21626388202" target="_blank" rel="noopener" aria-label="Whatsapp"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35zM12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88a9.82 9.82 0 0 1 6.99 2.9 9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.43 9.88-9.88 9.88zM20.46 3.49A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.31-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.49-8.41z"></path></svg></a>              </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Articles récents</h4>
+      <ul class="footer-posts">
+                  <li><a href="/blog/erp-de-scolarite-qui-pilote-le-deploiement-quand-chacun-pilote-son-perimetre/">ERP de scolarité : qui pilote le déploiement quand chacun pilote son périmètre ?</a><small><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"></rect><path d="M16 2v4M8 2v4M3 10h18"></path></svg> 3 déc. 2026</small></li>
+                  <li><a href="/blog/un-chercheur-en-securite-rapporte-avoir-detecte-une-exploitation-reussie-de-la-faille-php2shell-alors-que-des-millions-d-hotes-php-tardent-a-appliquer/">Un chercheur en sécurité rapporte avoir détecté une exploitation réussie de la faille PHP2Shell, alors que des millions d'hôtes PHP tardent à appliquer les correctifs et restent exposés en ligne</a><small><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"></rect><path d="M16 2v4M8 2v4M3 10h18"></path></svg> 1 déc. 2026</small></li>
+                  <li><a href="/blog/la-poste-s-entend-avec-4-syndicats-sur-l-ia-au-travail/">La Poste s’entend avec 4 syndicats sur l’IA au travail</a><small><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"></rect><path d="M16 2v4M8 2v4M3 10h18"></path></svg> 30 nov. 2026</small></li>
+              </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Liens utiles</h4>
+      <ul class="footer-links">
+        <li><a href="/#services">Domaines</a></li>
+        <li><a href="/formations/">Formations</a></li>
+        <li><a href="/enseignement/">Enseignement</a></li>
+        <li><a href="/blog/">Articles</a></li>
+        <li><a href="https://www.udemy.com/user/kamel-abbassi/" target="_blank" rel="noopener">Udemy</a></li>      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul class="footer-contact">
+        <li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"></path><circle cx="12" cy="10" r="3"></circle></svg><span>Tunis, Tunisie</span></li>
+        <li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg><a href="tel:+21626388202" dir="ltr">+216 26 388 202</a></li>
+        <li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-10 6L2 7"></path></svg><a href="mailto:abbassi.kamel@gmail.com">abbassi.kamel@gmail.com</a></li>
+        <li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"></rect><path d="M16 2v4M8 2v4M3 10h18"></path></svg><a href="https://calendly.com/abbassi-kamel/30min" target="_blank" rel="noopener">Prendre rendez-vous</a></li>      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container footer-bottom-inner">
+      <span>© 2026 Dr Kamel Abbassi. Tous droits réservés.</span>
+    </div>
+  </div>
+  <button type="button" class="back-to-top" aria-label="Haut de page" data-back-to-top="">↑</button>
+</footer>
+  <a class="whatsapp-fab" href="https://wa.me/+21626388202" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="ic" width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35zM12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88a9.82 9.82 0 0 1 6.99 2.9 9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.43 9.88-9.88 9.88zM20.46 3.49A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.31-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.49-8.41z"></path></svg></a>
+  <script src="/assets/js/site.js?v=1796200002" defer=""></script>
+
+
+</body></html>
